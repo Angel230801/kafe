@@ -11,17 +11,40 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
     crossorigin="anonymous"
   />
+  <style>
+    body {
+      background: linear-gradient(180deg, #f5efe6 0%, #e8d8c5 55%, #dcc3a5 100%);
+      color: #2b180e;
+    }
+
+    .titulo-cafe-degradado {
+      background: linear-gradient(90deg, #3b1e0e 0%, #7c4727 55%, #b56e3a 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .panel-cafe {
+      background-color: #fffdf9;
+      border-color: #dec9af !important;
+    }
+
+    .footer-cafe {
+      background: linear-gradient(90deg, #241208 0%, #3b1e0e 50%, #241208 100%);
+      color: #f5efe6;
+    }
+  </style>
 </head>
-<body class="bg-light d-flex flex-column min-vh-100">
-  <nav class="navbar navbar-dark bg-dark shadow-sm mb-4">
-    <div class="container">
+<body class="d-flex flex-column min-vh-100">
+  <nav class="navbar navbar-dark shadow-sm mb-4 footer-cafe">
+    <div class="container justify-content-center">
       <span class="navbar-brand mb-0 h1">kafe</span>
     </div>
   </nav>
 
   <header class="container mb-4">
-    <div class="p-4 bg-white rounded-3 border shadow-sm">
-      <h1 class="h3 mb-2">Menú Digital — kafe</h1>
+    <div class="p-4 rounded-3 border shadow-sm panel-cafe text-center">
+      <h1 class="h2 fw-bold mb-2 titulo-cafe-degradado">Menú Digital — kafe</h1>
       <p class="text-muted mb-0">
         Explora nuestras especialidades de café y repostería para realizar tu pedido.
       </p>
@@ -33,11 +56,11 @@
     <div id="contenedor-menu" class="row g-4"></div>
   </main>
 
-  <footer class="bg-dark text-light py-3 mt-auto">
-    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+  <footer class="py-3 mt-auto footer-cafe text-center">
+    <div class="container d-flex flex-column align-items-center gap-1 small">
       <div>
         <span>Correo: <strong>pedidos.kafe@gmail.com</strong></span>
-        <span class="mx-2 text-secondary">|</span>
+        <span class="mx-2 text-warning-emphasis">|</span>
         <span>Contacto: <strong>+58 412-555-0194</strong></span>
       </div>
       <div>
@@ -72,7 +95,7 @@
             aria-label="Cerrar"
           ></button>
         </div>
-        <div class="modal-body small text-secondary">
+        <div class="modal-body small text-secondary text-start">
           <p>
             <strong>1. Uso del menú:</strong> Los precios y descripciones mostrados en
             <strong>kafe</strong> son referenciales y están sujetos a disponibilidad diaria del local.
