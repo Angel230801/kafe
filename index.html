@@ -34,11 +34,74 @@
   </main>
 
   <footer class="bg-dark text-light py-3 mt-auto">
-    <div class="container text-center small">
-      kafe • Proyecto Final Corte III — Electiva I PR26-3
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+      <div>
+        <span>Correo: <strong>pedidos.kafe@gmail.com</strong></span>
+        <span class="mx-2 text-secondary">|</span>
+        <span>Contacto: <strong>+58 412-555-0194</strong></span>
+      </div>
+      <div>
+        <a
+          href="#"
+          class="text-light text-decoration-underline"
+          data-bs-toggle="modal"
+          data-bs-target="#modalTerminosLegales"
+        >
+          Términos legales
+        </a>
+      </div>
     </div>
   </footer>
 
+  <!-- Modal de Términos Legales -->
+  <div
+    class="modal fade"
+    id="modalTerminosLegales"
+    tabindex="-1"
+    aria-labelledby="modalTerminosLegalesLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalTerminosLegalesLabel">Términos Legales — kafe</h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+        <div class="modal-body small text-secondary">
+          <p>
+            <strong>1. Uso del menú:</strong> Los precios y descripciones mostrados en
+            <strong>kafe</strong> son referenciales y están sujetos a disponibilidad diaria del local.
+          </p>
+          <p>
+            <strong>2. Pedidos y atención:</strong> Las consultas o solicitudes de pedido realizadas
+            a través de nuestro correo o número de contacto se atienden dentro del horario operativo.
+          </p>
+          <p class="mb-0">
+            <strong>3. Propiedad y datos:</strong> La marca <strong>kafe</strong>, sus textos y
+            presentación visual corresponden a este proyecto. Solo se utilizan los datos de contacto
+            que el cliente decida compartir voluntariamente.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-dark btn-sm" data-bs-dismiss="modal">
+            Entendido
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS (necesario para abrir el modal de términos legales) -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
   <script src="app.js"></script>
 </body>
 </html>
