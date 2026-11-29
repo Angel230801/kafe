@@ -33,12 +33,22 @@
       background: linear-gradient(90deg, #241208 0%, #3b1e0e 50%, #241208 100%);
       color: #f5efe6;
     }
+
+    .brand-logo {
+      height: 40px;
+      width: auto;
+      object-fit: contain;
+    }
   </style>
 </head>
 <body class="d-flex flex-column min-vh-100">
+  <!-- Franja superior con alineación a la izquierda e imagen representativa -->
   <nav class="navbar navbar-dark shadow-sm mb-4 footer-cafe">
-    <div class="container justify-content-center">
-      <span class="navbar-brand mb-0 h1">kafe</span>
+    <div class="container justify-content-start">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img src="image_5.png" alt="Logo de kafe" class="brand-logo" />
+        <span class="mb-0 h1">kafe</span>
+      </a>
     </div>
   </nav>
 
